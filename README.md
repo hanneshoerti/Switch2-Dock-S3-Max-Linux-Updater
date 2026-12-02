@@ -105,7 +105,7 @@ sudo apt install squashfs-tools libusb-1.0-0   # bzw. squashfs-tools libusb unte
 
 | Gerät | Chip-Variante | Vorher → Nachher | Ergebnis |
 |---|---|---|---|
-| Switch 2 Dock S3 Max | CH7218, FLASH, Crystal 25MHz | V09.09.84 → V09.09.81 | ✅ |
+| Switch 2 Dock S3 Max | CH7218, FLASH, Crystal 25MHz | V09.09.81 → V09.09.84 | ✅ |
 
 Rückmeldungen zu anderen Geräten gerne als Issue, idealerweise mit der Ausgabe von „Gerät prüfen“.
 
