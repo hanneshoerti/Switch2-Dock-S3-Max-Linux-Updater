@@ -1,0 +1,6 @@
+# Chrontel CH7218 (z. B. Switch-2-Dock S3 Max) - Zugriff ohne root für ch7218_update.py
+# Installieren:
+#   sudo cp 70-ch7218.rules /etc/udev/rules.d/
+#   sudo udevadm control --reload-rules && sudo udevadm trigger
+# Danach das Dock ab- und wieder anstecken.
+SUBSYSTEM=="usb", ATTR{idVendor}=="0639", ATTR{idProduct}=="721[6789]", MODE="0660", TAG+="uaccess"

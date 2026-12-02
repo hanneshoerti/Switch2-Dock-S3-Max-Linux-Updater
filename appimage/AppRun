@@ -1,0 +1,14 @@
+#!/bin/sh
+HERE="$(dirname "$(readlink -f "$0")")"
+export CH7218_LIBUSB="$HERE/usr/lib/libusb-1.0.so.0"
+unset PYTHONPATH PYTHONHOME
+PY="$HERE/usr/python/bin/python3"
+APP="$HERE/usr/app"
+export PYTHONPATH="$APP"
+if [ $# -gt 0 ]; then
+    exec "$PY" -s "$APP/ch7218_update.py" "$@"
+fi
+if [ -z "$DISPLAY" ] && [ -z "$WAYLAND_DISPLAY" ]; then
+    exec "$PY" -s "$APP/ch7218_update.py" --help
+fi
+exec "$PY" -s "$APP/ch7218_gui.py"

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=CH7218 Firmware Update
+Comment=Firmware-Updater für das Switch-2-Dock S3 Max (Chrontel CH7218)
+Exec=AppRun
+Icon=ch7218-update
+Terminal=false
+Categories=Utility;

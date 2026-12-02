@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+build/
+dist/
+# Firmware und Sicherungen nie einchecken
+*.IMG
+*.img
+*.bin
+usb-trace-*.txt
